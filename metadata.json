@@ -1,0 +1,5 @@
+{
+  "name": "The Question Explorer Game",
+  "description": "A colorful interactive game where players can explore answers to intriguing questions using AI search, plus a daily challenge mode.",
+  "requestFramePermissions": []
+}
